@@ -5,7 +5,6 @@ Package translator contains two nodes:
 KeyLogger node waits for keyboard inputs and publishes them to topics /keylogger/press and /keylogger/release as ros2 Char types.
 Publisher_member_function publishes linear and angular speeds on /turtle1/cmd_vel as ros2 based on data recived from mentioned above topics.
 
-![](https://ibb.co/yWyjWDd)![](https://ibb.co/yWyjWDd)
 
 Instruction:
 
