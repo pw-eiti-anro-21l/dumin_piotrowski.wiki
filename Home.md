@@ -6,6 +6,7 @@ KeyLogger node waits for keyboard inputs and publishes them to topics /keylogger
 Publisher_member_function publishes linear and angular speeds on /turtle1/cmd_vel as ros2 based on data recived from mentioned above topics.
 
 ![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/Przechwytywanie.PNG)
+![](https://i.ibb.co/vZPnZbV/Microsoft-Teams-image.png)
 
 Instruction:
 
