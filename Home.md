@@ -20,8 +20,10 @@ Instruction:
 	-to open the listener node:
 		-open new teminal window
 		-source this path with command ". install/setup.bash"
-		-type "ros2 run translator listener		
+		-type "ros2 run translator listener
+		
 Now you'll able to control turtlesim through the talker node by pressing:
+
 	-w - foward
 	-s - backward
 	-a - rotate left
