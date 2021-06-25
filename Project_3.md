@@ -19,9 +19,21 @@ Running package:
 
 * Nodes KDL_DKIN and NONKDL_DKIN.py can be run using "ros2 run <NodeName>"
 
+Nodes graph:
+* NONKDL_DKIN.py
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/rqt_NONKDL.png?raw=true)
+
+* KDL_DKIN
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/rqt_KDL.png?raw=true)
+
 Tests:
+
+* Visual in rviz:
 
 ![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/Nodes_comparison.png?raw=true)
 ![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/Nodes_comparison2.png?raw=true)
+
+* Numerical in rqt topic monitor:
+ 
 
 Both nodes produce accurate coordinates of tip, but NONKDL_DKIN.py has noticable delay.
