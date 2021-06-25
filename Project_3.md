@@ -11,6 +11,7 @@ Installation:
 * Build package using colcon in your workspace
 
 Running package:
+> all nodes and launch files must be run from workspace folder
 
 * package contains 3 launch files that can be run using "ros2 launch <LaunchFile>"
     1. my_robot.launch.py - runs rviz, my_robot.urdf.xml in robot_state_publisher and joint_state_publisher_gui
@@ -32,6 +33,7 @@ Tests:
 
 ![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/Nodes_comparison.png?raw=true)
 ![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/Nodes_comparison2.png?raw=true)
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/orientation.png?raw=true)
 
 * Numerical in rqt topic monitor:
  
