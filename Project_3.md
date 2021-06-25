@@ -21,10 +21,10 @@ Running package:
 
 Nodes graph:
 * NONKDL_DKIN.py
-![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/rqt_NONKDL.png?raw=true)
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/rqt_NONKDL.png?raw=true)
 
 * KDL_DKIN
-![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/rqt_KDL.png?raw=true)
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/rqt_KDL.png?raw=true)
 
 Tests:
 
@@ -35,5 +35,7 @@ Tests:
 
 * Numerical in rqt topic monitor:
  
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/values_comparison1.png?raw=true)
+![](https://github.com/pw-eiti-anro-21l/dumin_piotrowski/blob/master/project3/values_comparison2.png?raw=true)
 
 Both nodes produce accurate coordinates of tip, but NONKDL_DKIN.py has noticable delay.
